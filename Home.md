@@ -36,3 +36,7 @@ var dias = txt.toInt()
 
 transforma a variável criada pelo usuário em um número inteiro
     
+
+## Resultado
+
+https://replit.com/@wendellnunes/if-else#main.kt
