@@ -20,4 +20,8 @@
         7 -> "7° dia da semana é sabado" 
         else -> "Valor errado" }
 
+## Para exibir o resultado da busca adicione o seguinte codigo
+
+        println(result)
+
     
