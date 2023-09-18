@@ -24,4 +24,15 @@
 
         println(result)
 
+## Um pouco mais sobre as funçoes 
+
+A função when() serve para aliviar o uso de muitos if() e else() no seu código, deixando-o mais limpo e facíl de ler
+
+var txt = readLine()!!
+
+essa variável pega o que foi digitado pelo usuário
+
+var dias = txt.toInt()
+
+transforma a variável criada pelo usuário em um número inteiro
     
